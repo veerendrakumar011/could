@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>SSH Connection Instructions</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+      padding: 20px;
+    }
+    pre {
+      background: #333;
+      color: #eee;
+      padding: 15px;
+      border-radius: 5px;
+      overflow-x: auto;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Connect to Your EC2 Instance</h1>
+
+  <p>Follow these steps to SSH into your EC2 server:</p>
+
+  <ol>
+    <li>Open Command Prompt or PowerShell.</li>
+    <li>Ensure your PEM file has correct permissions.</li>
+    <li>Run this command:</li>
+  </ol>
+
+  <pre>
+ssh -i "C:\Users\veere\.ssh\kumar011.pem" ubuntu@ec2-13-49-223-131.eu-north-1.compute.amazonaws.com
+  </pre>
+
+  <p>If you get a permissions error, adjust the file permissions manually:</p>
+
+  <ul>
+    <li>Right-click the `.pem` file → Properties → Security</li>
+    <li>Remove all users except your own Windows user</li>
+    <li>Give yourself Read-only access</li>
+  </ul>
+
+</body>
+</html>
